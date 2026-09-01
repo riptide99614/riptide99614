@@ -1,9 +1,13 @@
 
 ### Hi, I'm Andi 👋
 
-Backend dev based in **Sidoarjo, Indonesia**. Mostly Python and a bit of Go.
+Backend dev previousl based in **Sidoarjo, Indonesia**. 
 
-Outside of work I'm part of **Sidoarjo Kings** — a small local gaming clan. Mostly weekend tournaments, occasional regional events.
+I am now in Hai Phong, Vietnam
+
+Mostly Python and a bit of Go.
+
+Outside of work I'm part of **Hai Phong Elite** — a small local gaming clan. Mostly weekend tournaments, occasional regional events.
 
 Crypto on the side. Watching, not trading much.
 
